@@ -1,4 +1,5 @@
 # SalonTech
+Proyecto de Milagros
 
 Sistema web de gestión de préstamos de materiales informáticos para centros educativos, desarrollado en PHP y MariaDB/MySQL con arquitectura en capas (presentación, lógica y persistencia).
 
